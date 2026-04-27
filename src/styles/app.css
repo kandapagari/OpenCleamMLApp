@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "./theme.css";
+
+@layer base {
+  html {
+    @apply h-full antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply m-0 h-full min-h-0 overflow-hidden text-[length:var(--text-base)] leading-snug;
+    font-family: var(--font-sans);
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    touch-action: manipulation;
+  }
+
+  #root {
+    @apply h-full min-h-0 w-full overflow-hidden;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+  }
+
+  button {
+    @apply cursor-pointer border-none bg-transparent;
+  }
+
+  a {
+    color: var(--accent);
+    @apply no-underline;
+  }
+}
+
+@import "./components.css";
