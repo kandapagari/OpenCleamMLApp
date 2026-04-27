@@ -9,3 +9,4 @@ src-tauri/gen/
 *.aab
 app-icon.png
 app-icon.svg
+.DS_Store
